@@ -1,5 +1,6 @@
 
 
+
 # to start learning python we can start with figuring out that how to print /output statements or values in python 
 
 # to print statement in python we can use print() function 
@@ -107,20 +108,5 @@ print("Area of rectangle = ", 10*5)
 print("Perimeter of rectangle = ", 2*(10+5))
 
 
-#----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-# INSERTING TEXT BETWEEN OUTPUTS
-
-# we can print text and value together to make output more understandable
-
-# example :
-
-print("My age is : ", 19)
-
-print("My name is : ", "Devanshi")
-
 
 #----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
